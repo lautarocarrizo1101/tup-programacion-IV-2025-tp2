@@ -1,0 +1,28 @@
+@url=http://localhost:3000
+
+### Listado de rectangulos
+GET {{url}}/rectangulos
+
+### Detalles de un rectangulo
+GET {{url}}/rectangulos/2
+
+### Agregar un rectangulo
+POST {{url}}/rectangulos
+Content-Type: application/json
+
+{
+    "base": 21,
+    "altura": 11
+}
+
+### Cambiar un rectangulo
+PUT {{url}}/rectangulos/3
+Content-Type: application/json
+
+{
+    "base": 6,
+    "altura": 10
+}
+
+### Borrar un rectangulo
+DELETE {{url}}/rectangulos/5
