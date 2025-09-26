@@ -1,0 +1,32 @@
+@url=http://localhost:3000
+
+### Listado de tareas
+GET {{url}}/tareas
+
+### Listado con filtro de estado de tareas
+GET {{url}}/tareas?estado=incompleto
+
+### Mostrar una tarea especifica por su id
+GET {{url}}/tareas/4
+
+### Agregar una nueva tarea 
+POST {{url}}/tareas
+Content-Type: application/json
+
+{
+    "nombre": "Tomar mate",
+    "estado": "incompleto"
+}
+
+### Cambiar una tarea
+PUT {{url}}/tareas/3
+Content-Type: application/json
+
+{
+    "nombre": "Comer",
+    "estado": "completo"
+}
+
+### Borrar una tarea
+
+DELETE {{url}}/tareas/4
