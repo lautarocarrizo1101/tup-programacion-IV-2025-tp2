@@ -1,0 +1,34 @@
+@url=http://localhost:3000
+
+### Listado de alumnos
+GET {{url}}/alumnos
+
+### Mostrar un alumno especifico
+GET {{url}}/alumnos/11
+
+### Agregar un alumno a la base de datos
+POST {{url}}/alumnos
+Content-Type: application/json
+
+{
+    "nombre": "Benjamin",
+    "nota1": 10,
+    "nota2": 8,
+    "nota3": 9,
+    "materiaId": 3
+}
+
+### Cambiar un alumno de la base de datos
+PUT {{url}}/alumnos/6
+Content-Type: application/json
+
+{
+    "nombre": "Moises",
+    "materiaId": 5,
+    "nota1": 10,
+    "nota2": 8,
+    "nota3": 9
+}
+
+### Borrar un alumno de la base de datos
+DELETE {{url}}/alumnos/
